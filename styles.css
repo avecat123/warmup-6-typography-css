@@ -1,0 +1,19 @@
+html {
+    background-color: rgb(250, 167, 200);
+    color: ghostwhite;
+}
+
+.site-id {
+    font-size: 120px;
+    line-height: .7;
+}
+
+.hot {
+    color: lightcoral;
+    font-weight: bold;
+}
+
+.callout {
+    text-align: right;
+    background-color: rgb(117, 55, 112);
+}
